@@ -14,6 +14,7 @@ Votre dépôt de travail pour les TP du module : tout ce qu'il faut y est.
 - `TP5-partie2/` : à ouvrir seulement après le débrief de la partie 1 du TP5 : il en contient le corrigé.
 - `planning.gan` : votre planning GanttProject, que vous complétez de TP en TP.
 - `corriges/` : le planning corrigé de chaque TP (`TP2.gan` à `TP7.gan`), pour repartir sur de bonnes bases si le vôtre est en retard ou cassé.
+- `support-cours.pdf` : les slides du cours.
 - `cheatsheet.pdf` : formules, règles, menus de GanttProject et vocabulaire.
 - `MISSION/` : la mission éclair du dernier après-midi.
 
