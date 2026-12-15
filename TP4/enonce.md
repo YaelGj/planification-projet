@@ -23,7 +23,7 @@ Attendu : 14 jours ouvrés du 07/12 au 31/12/2026.
 
 ## 2. La capacité (70 min)
 
-1. Dans le tableau « Capacité », écrivez une ligne par personne et par mois. Capacité = (jours ouvrés − absences) × affectation.
+1. Dans le tableau « Capacité », complétez les absences, puis la capacité = (jours ouvrés − absences) × affectation.
 2. L'affectation est la part du temps donnée au projet (tableau « Les personnes »).
 3. Comparez avec la charge du mois : qui manque de capacité ?
 

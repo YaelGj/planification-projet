@@ -11,12 +11,12 @@ Avant de commencer, reprenez dans planning.gan la WBS corrigée de TP3/donnees.m
 
 ## 1. Estimer (45 min)
 
-1. Dans le tableau « Estimation », copiez O, M et P, puis calculez E = (O + 4M + P) ÷ 6 pour chaque tâche.
+1. Dans le tableau « Estimation », complétez la valeur qui manque et les E vides : E = (O + 4M + P) ÷ 6.
 2. Si P dépasse 2 × O, écrivez une hypothèse en une phrase. Sinon, écrivez « — ».
 
 Indice : une valeur manque dans les données : demandez-la au « dev ».
 
-Attendu : une ligne par tâche + la ligne PROV ; E juste à 0,1 près.
+Attendu : la valeur manquante trouvée ; E juste à 0,1 près.
 
 ## 2. Risques et provision (35 min)
 
