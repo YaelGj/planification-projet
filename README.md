@@ -12,6 +12,7 @@ Votre dépôt de travail pour les TP du module : tout ce qu'il faut y est.
 
 - `TP1/` à `TP8/` : un dossier par TP, avec l'énoncé (`enonce.md`), les données, le fichier à remplir (`rendu.md`) et les bonus (`bonus.md`).
 - `TP5-partie2/` : à ouvrir seulement après le débrief de la partie 1 du TP5 : il en contient le corrigé.
+- `guide-tp.html` vous guide : ouvrez cette page avec Edge ou Chrome et choisissez le dossier de votre dépôt. Elle montre les étapes et écrit vos réponses dans vos fichiers. Vous pouvez aussi les modifier à la main.
 - `planning.gan` : votre planning GanttProject, que vous complétez de TP en TP.
 - `corriges/` : le planning corrigé de chaque TP (`TP2.gan` à `TP7.gan`), pour repartir sur de bonnes bases si le vôtre est en retard ou cassé.
 - `support-cours.pdf` : les slides du cours.
