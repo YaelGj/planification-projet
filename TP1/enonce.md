@@ -7,8 +7,9 @@ Ouvrez TP1/cas.md et lisez-le jusqu'au bout : le compte rendu de Thomas, à la f
 
 ## 1. Objectif et périmètre
 
-1. Écrivez l'objectif en une phrase : ce qu'on livre, et la date de mise en service.
-2. Listez au moins 3 éléments hors périmètre, pris dans le cas ou dans les réponses de Thomas.
+1. Envoyez d'abord le lien de votre dépôt avec le formulaire de rendu, dont l'adresse est dans le README.
+2. Écrivez l'objectif en une phrase : ce qu'on livre, et la date de mise en service.
+3. Listez au moins 3 éléments hors périmètre, pris dans le cas ou dans les réponses de Thomas.
 
 Indice : dans son compte rendu, à la fin du cas, Thomas dit ce qu'on ne fera pas.
 

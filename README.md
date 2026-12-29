@@ -4,7 +4,7 @@ Votre dépôt de travail pour les TP du module : tout ce qu'il faut y est.
 
 ## Démarrer
 
-1. Cliquez sur **Use this template**, puis **Create a new repository** : vous obtenez votre propre dépôt.
+1. Cliquez sur **Use this template**, puis **Create a new repository** : vous obtenez votre propre dépôt. Choisissez « Public » et donnez tout de suite son lien au formateur avec le [formulaire de rendu](https://docs.google.com/forms/d/e/1FAIpQLSfwUEf-WUC0jZeu_ZUeIJf6G3VKmNRUmF8S1NQZdPnoPDcTdA/viewform).
 2. Clonez votre dépôt sur votre poste.
 3. Installez GanttProject : https://www.ganttproject.biz/download
 
