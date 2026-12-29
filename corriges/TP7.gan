@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Application de commande en ligne — GrandArome (fictif)" company="GrandArome (fictif)" webLink="" view-date="2026-12-07" view-index="0" version="3.4.3400" locale="fr">
-    <description><![CDATA[Cas fictif, exercice pédagogique. Lancement le lundi 07/12/2026 ; mise en service imposée le lundi 01/03/2027.]]></description>
+<?xml version="1.0" encoding="UTF-8"?><project name="Application de commande en ligne — GrandArome" company="GrandArome" webLink="" view-date="2026-12-07" view-index="0" version="3.4.3400" locale="fr">
+    <description><![CDATA[Lancement le lundi 07/12/2026 ; mise en service imposée le lundi 01/03/2027.]]></description>
     <view zooming-state="default:3" id="gantt-chart">
         <field id="tpd3" name="Nom" width="220" order="0"/>
         <field id="tpd4" name="Date de début" width="90" order="1"/>
@@ -21,10 +21,10 @@
             <days/>
         </day-types>
         <date year="2026" month="12" date="25" type="HOLIDAY"><![CDATA[Jour férié]]></date>
-        <date year="2026" month="12" date="28" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
-        <date year="2026" month="12" date="29" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
-        <date year="2026" month="12" date="30" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
-        <date year="2026" month="12" date="31" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
+        <date year="2026" month="12" date="28" type="HOLIDAY"><![CDATA[Fermeture de GrandArome]]></date>
+        <date year="2026" month="12" date="29" type="HOLIDAY"><![CDATA[Fermeture de GrandArome]]></date>
+        <date year="2026" month="12" date="30" type="HOLIDAY"><![CDATA[Fermeture de GrandArome]]></date>
+        <date year="2026" month="12" date="31" type="HOLIDAY"><![CDATA[Fermeture de GrandArome]]></date>
         <date year="2027" month="1" date="1" type="HOLIDAY"><![CDATA[Jour férié]]></date>
     </calendars>
     <tasks empty-milestones="true">

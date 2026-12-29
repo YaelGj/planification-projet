@@ -1,6 +1,6 @@
 # TP5 (partie 2) — Données de départ
 
-Cas fictif, exercice pédagogique. Les chiffres sont fictifs.
+Les chiffres sont fictifs.
 
 Remis après le débrief de la partie 1 : ce fichier en donne le corrigé.
 

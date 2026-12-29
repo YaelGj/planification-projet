@@ -9,7 +9,7 @@ Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP6.gan.
 
 Le comité a accepté la demande de changement. Avant de commencer, mettez planning.gan à jour avec la baseline après comité (TP7/donnees.md), puis enregistrez un nouvel état de référence.
 
-## 1. Le suivi (60 min)
+## 1. Le suivi
 
 1. Dans le tableau « Suivi », calculez l'avancement = fait ÷ (fait + reste), en %, arrondi à l'unité.
 2. Calculez l'écart en jours ouvrés : fin prévue − fin de la baseline. La fin prévue est le 15/01/2027 + le reste à faire. Une tâche finie garde sa date de la baseline.
@@ -19,7 +19,7 @@ Indice : T4 est annoncée « finie à 90 % » : calculez son avancement avec le 
 
 Attendu : l'avancement de T4 sous les 90 % annoncés.
 
-## 2. Le rapport (60 min)
+## 2. Le rapport
 
 1. Écrivez un rapport à Thomas de 400 mots au plus, sous les 4 titres de rendu.md.
 2. Terminez par la décision que vous demandez à Thomas, avec au moins 2 options.

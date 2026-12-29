@@ -1,6 +1,6 @@
 # TP7 — Données de départ
 
-Cas fictif, exercice pédagogique. Les chiffres sont fictifs.
+Les chiffres sont fictifs.
 
 ## Le message du prestataire de paiement
 

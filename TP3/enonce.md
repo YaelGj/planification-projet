@@ -9,7 +9,7 @@ Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP2.gan.
 
 Avant de commencer, reprenez dans planning.gan la WBS corrigée de TP3/donnees.md : mêmes lots, mêmes noms, et les ids T1 à T10 et J1 à J4.
 
-## 1. Estimer (45 min)
+## 1. Estimer
 
 1. Dans le tableau « Estimation », complétez la valeur qui manque et les E vides : E = (O + 4M + P) ÷ 6.
 2. Si P dépasse 2 × O, écrivez une hypothèse en une phrase. Sinon, écrivez « — ».
@@ -18,7 +18,7 @@ Indice : une valeur manque dans les données : demandez-la au « dev ».
 
 Attendu : la valeur manquante trouvée ; E juste à 0,1 près.
 
-## 2. Risques et provision (35 min)
+## 2. Risques et provision
 
 1. Dans le tableau « Risques », écrivez 3 risques du cas au moins. Pour chacun, donnez la probabilité et l'impact (de 1 à 3), la criticité (probabilité × impact), une parade et un responsable.
 2. Sur la ligne PROV, écrivez la provision : un tiers de la somme des (P − E) de toutes les tâches estimées, arrondi au jour le plus proche.
@@ -27,7 +27,7 @@ Indice : les remarques de l'équipe et les réponses du « dev » sont des risqu
 
 Attendu : 3 risques au moins ; aucune tâche gonflée.
 
-## 3. Affectations (30 min)
+## 3. Affectations
 
 1. Prédisez : une personne passe de 100 % à 50 % sur une tâche. La durée double, reste la même ou baisse de moitié ?
 2. Dans planning.gan, donnez à chaque tâche sa personne et sa part du temps (onglet Ressources, colonne « Unité »).

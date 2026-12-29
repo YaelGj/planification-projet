@@ -8,4 +8,4 @@ Léo veut ne garder que les valeurs optimistes : pourquoi est-ce risqué, chiffr
 
 ## B2. Ce que coûte le projet
 
-Après le commit « TP3 », donnez à chaque personne un taux de 500 € par jour (fictif), puis affichez la colonne « Coût ». Quel est le coût de chaque lot et du projet ?
+Après le commit « TP3 », donnez à chaque personne un taux de 500 € par jour, puis affichez la colonne « Coût ». Quel est le coût de chaque lot et du projet ?

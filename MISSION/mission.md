@@ -1,7 +1,7 @@
 # Mission éclair — votre projet
 
 Projet au choix du binôme : une appli, un jeu, un événement, un projet perso. Non noté.
-Faites valider votre idée par le formateur (2 min) : 8 à 12 tâches, 1 à 3 mois, début en 2027.
+Faites valider votre idée par le formateur : 8 à 12 tâches, 1 à 3 mois, début en 2027.
 mission.gan contient déjà les jours fériés 2027. Remplacez chaque TODO, sauf celui du bonus, qui est facultatif.
 
 ## 1. Le projet

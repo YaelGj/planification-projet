@@ -9,7 +9,7 @@ Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP3.gan.
 
 Vers la 60e minute, le formateur annonce un imprévu. Tenez-en compte dans votre travail.
 
-## 1. Le calendrier (50 min)
+## 1. Le calendrier
 
 1. Prédisez : combien de jours ouvrés du 07/12 au 31/12/2026 ? Puis comptez.
 2. Comptez les jours ouvrés (du lundi au vendredi, hors fériés et fermeture) mois par mois, du 07/12/2026 au 26/02/2027.
@@ -21,7 +21,7 @@ Indice : le 01/01/2027 est férié et dans la fermeture : en janvier, on ne le r
 
 Attendu : 14 jours ouvrés du 07/12 au 31/12/2026.
 
-## 2. La capacité (70 min)
+## 2. La capacité
 
 1. Dans le tableau « Capacité », complétez les absences, puis la capacité = (jours ouvrés − absences) × affectation.
 2. L'affectation est la part du temps donnée au projet (tableau « Les personnes »).

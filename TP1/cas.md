@@ -1,6 +1,6 @@
 # TP1 — Le cas
 
-Cas fictif, exercice pédagogique. Les chiffres marqués « fictif » sont inventés pour l'exercice.
+Les chiffres sont fictifs.
 
 ## Le mail de Thomas
 
@@ -19,7 +19,7 @@ Thomas
 
 Présents : Thomas, Nadège Moulin, Odile Grain, Karim Caisse, Léo, vous.
 
-- **Les utilisateurs** : les cafés et restaurants qui achètent le café de GrandArome (environ 300 clients, fictif).
+- **Les utilisateurs** : les cafés et restaurants qui achètent le café de GrandArome (environ 300 clients).
 - **Ce que l'application doit faire** : le client se connecte, choisit ses cafés et leurs quantités, valide sa commande et la paie en ligne. La commande arrive directement à l'entrepôt. Le client reçoit un mail de confirmation et peut revoir ses commandes passées.
 - **Le paiement** : le module de paiement en ligne est fourni par un prestataire extérieur ; l'équipe l'intègre.
 - **Karim** : « Mes préparateurs doivent être formés avant le premier jour. »

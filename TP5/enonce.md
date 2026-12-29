@@ -7,7 +7,7 @@ Ouvrez TP5/donnees.md.
 
 Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP4.gan.
 
-## 1. Les liens (25 min)
+## 1. Les liens
 
 1. Dans planning.gan, créez tous les liens décrits par les phrases de TP5/donnees.md, avec leurs décalages.
 2. Pour régler un lien, ouvrez les propriétés de la tâche qui suit, onglet Prédécesseurs : « Relation » donne le type du lien, « Retard » le décalage.
@@ -16,7 +16,7 @@ Indice : « Commence quand … est fini » = fin → début ; « 2 jours après 
 
 Attendu : tous les liens de chaque phrase.
 
-## 2. Le calcul à la main (65 min)
+## 2. Le calcul à la main
 
 1. Remplissez le tableau « Calcul ». T1, J1 et J3 sont donnés : J3 vérifie votre calcul.
 2. Au plus tôt, du début vers la fin : fin = début + durée.
@@ -27,7 +27,7 @@ Indice : avec plusieurs tâches avant, prenez la plus tardive des fins. Avec plu
 
 Attendu : la plus grande fin au plus tôt = la durée du projet.
 
-## 3. Le chemin critique (15 min)
+## 3. Le chemin critique
 
 1. Prédisez : d'après votre calcul à la main, quelles tâches sont critiques ?
 2. Listez dans l'ordre les tâches à marge nulle : elles forment le chemin critique.
@@ -39,7 +39,7 @@ Attendu : une durée qui tient avant la mise en service imposée.
 
 ## Pour finir
 
-- Relecture croisée (5 min) : comparez la durée du projet et le chemin critique avec votre binôme.
+- Relecture croisée : comparez la durée du projet et le chemin critique avec votre binôme.
 - Complétez TP5/rendu.md et planning.gan, puis faites un commit « TP5 partie 1 ».
 - Fini en avance ? Les bonus sont dans bonus.md.
 
@@ -52,7 +52,7 @@ Ouvrez le dossier TP5-partie2 seulement après le débrief de la partie 1 : il e
 
 Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP5-partie1.gan.
 
-## 1. La surcharge (70 min)
+## 1. La surcharge
 
 1. Prédisez : pour supprimer la surcharge, faut-il reculer la fin du projet ?
 2. Dans le Diagramme des Ressources, trouvez qui dépasse 100 %, et quand.
@@ -63,7 +63,7 @@ Indice : les marges sont dans donnees-2.md. Si la marge est trop petite, la fin 
 
 Attendu : plus aucune barre au-dessus de 100 %.
 
-## 2. La baseline (50 min)
+## 2. La baseline
 
 1. Prédisez : après le nouvel état de référence, la date de fin change-t-elle ?
 2. Après le décalage, enregistrez un état de référence : « Etats de référence du projet… », puis « Nouvel état de référence ».

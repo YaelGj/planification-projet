@@ -1,6 +1,6 @@
 # TP4 — Données de départ
 
-Cas fictif, exercice pédagogique. Les chiffres sont fictifs.
+Les chiffres sont fictifs.
 
 ## Le message de Thomas
 
@@ -11,7 +11,7 @@ Cas fictif, exercice pédagogique. Les chiffres sont fictifs.
 - Période : du lundi 07/12/2026 au vendredi 26/02/2027.
 - Jour ouvré : du lundi au vendredi, hors jours fériés et fermeture.
 - Jours fériés : 25/12/2026, 01/01/2027.
-- Fermeture de GrandArome (fictif) : du 28/12/2026 au 01/01/2027.
+- Fermeture de GrandArome : du 28/12/2026 au 01/01/2027.
 
 ## Les personnes et leur part du temps donnée au projet
 

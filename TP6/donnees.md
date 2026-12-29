@@ -1,6 +1,6 @@
 # TP6 — Données de départ
 
-Cas fictif, exercice pédagogique. Les chiffres sont fictifs.
+Les chiffres sont fictifs.
 
 ## Le message d'Odile Grain
 
@@ -24,7 +24,7 @@ Chaque travail finit avant la validation d'Odile.
 
 Durée d'un travail = charge ÷ affectation, arrondie au jour supérieur.
 
-Taux journalier (fictif) : 500 € par jour-personne. Coût = somme de la colonne charge (C1 à C3) × 500 € ; la validation d'Odile est un délai : elle n'ajoute aucun jour-personne.
+Taux journalier : 500 € par jour-personne. Coût = somme de la colonne charge (C1 à C3) × 500 € ; la validation d'Odile est un délai : elle n'ajoute aucun jour-personne.
 
 ## La baseline (corrigé du TP5)
 

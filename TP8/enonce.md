@@ -7,7 +7,7 @@ Ouvrez TP8/donnees.md.
 
 Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP7.gan.
 
-## 1. Prévu et réel (55 min)
+## 1. Prévu et réel
 
 1. Pour chaque jalon du TP2, notez la date prévue (baseline), la date réelle (section « Le réel ») et l'écart en jours ouvrés.
 2. Pour chaque fait de « Ce qui s'est passé », notez la durée prévue, la durée réelle, l'écart, le type (estimation, imprévu ou changement de périmètre) et la cause.
@@ -17,7 +17,7 @@ Indice : pour les jalons, comparez avec la baseline, pas avec le premier plannin
 
 Attendu : une ligne par jalon du TP2 ; chaque écart classé.
 
-## 2. Les leçons (55 min)
+## 2. Les leçons
 
 1. Écrivez 3 actions pour le prochain projet, chacune reliée à un écart de l'étape 1.
 2. L'une porte sur l'estimation (TP3), une autre sur le suivi (TP7).

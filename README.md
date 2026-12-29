@@ -22,7 +22,7 @@ Votre dépôt de travail pour les TP du module : tout ce qu'il faut y est.
 
 Remplissez `rendu.md`, enregistrez `planning.gan`, puis faites un commit nommé comme le TP (« TP3 », « TP5 partie 1 »…).
 
-Chacun rend son propre travail ; le binôme sert à s'entraider. Les durées des étapes sont des repères.
+Chacun rend son propre travail ; le binôme sert à s'entraider. Les durées des TP sont des repères.
 
 Les TP ne sont pas notés. Seul le QCM du dernier jour l'est, et il reprend les situations des TP.
 
