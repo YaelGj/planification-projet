@@ -9,95 +9,149 @@
 :root {
   --encre: #2B2B2B; --fond: #FAF9F6; --marine: #1E2A44; --panneau: #F0EEE6;
   --ardoise: #4A6A84; --rouille: #AD4F0E; --orange: #D97F35; --gris: #5C6168; --trait: #DDD9CE;
+  --creme: #FBEDE3; --bord-champ: #8C8878;
   --titre: Cambria, Georgia, serif;
+  --marge: clamp(16px, 3vw, 32px); --bloc: clamp(16px, 2vw, 24px); --rayon: 10px;
+  --ombre: 0 1px 2px #1e2a4414, 0 4px 14px #1e2a440d;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-body { margin: 0; background: var(--fond); color: var(--encre); font: 16px/1.5 Calibri, "Segoe UI", sans-serif; }
-h1, h2, h3 { font-family: var(--titre); color: var(--marine); line-height: 1.2; }
+body { margin: 0; background: var(--fond); color: var(--encre); font: 16px/1.55 Calibri, "Segoe UI", system-ui, sans-serif; overflow-wrap: break-word; }
+h1, h2, h3 { font-family: var(--titre); color: var(--marine); line-height: 1.2; text-wrap: balance; }
+p { margin: 0 0 12px; }
+a { color: var(--ardoise); font-weight: 600; text-underline-offset: 3px; }
+a:hover { color: var(--rouille); }
 button, select, textarea { font: inherit; color: inherit; }
-button { cursor: pointer; }
+button { cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
 :focus-visible { outline: 3px solid var(--ardoise); outline-offset: 2px; }
-code { font: .9em Consolas, "Cascadia Mono", monospace; background: var(--panneau); padding: 1px 4px; border-radius: 3px; }
+code { font: .9em Consolas, "Cascadia Mono", monospace; background: var(--panneau); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
 
-.haut { background: var(--marine); color: #fff; border-top: 5px solid var(--orange); padding: 14px 28px 0; }
-.haut-ligne { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; }
-.haut strong { font: 700 21px var(--titre); }
-#dossier { background: none; border: 1px solid #ffffff80; color: #fff; border-radius: 6px; padding: 6px 14px; }
-#dossier.ouvert { border-color: transparent; }
-#onglets-tp { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 14px; }
-#onglets-tp button { background: #ffffff1a; color: #fff; border: 0; border-radius: 6px 6px 0 0; padding: 8px 18px; }
+.haut { background: var(--marine); color: #fff; border-top: 4px solid var(--orange); padding: 16px max(var(--marge), (100% - 1500px) / 2 + var(--marge)) 0; }
+.haut :focus-visible { outline-color: #fff; outline-offset: -4px; }
+.haut-ligne { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; }
+.haut strong { font: 700 clamp(18px, 2.2vw, 22px)/1.25 var(--titre); }
+#dossier { background: none; border: 1px solid #ffffff80; color: #fff; border-radius: 6px; padding: 7px 14px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#dossier:hover { background: #ffffff1f; }
+#dossier.ouvert { border-color: #ffffff40; }
+/* une seule ligne d'onglets, qui défile si l'écran est étroit */
+#onglets-tp, #onglets-doc { position: relative; display: flex; overflow-x: auto; scrollbar-width: thin; }
+#onglets-tp { gap: 4px; margin-top: 16px; scrollbar-color: #ffffff59 transparent; }
+#onglets-tp button, #onglets-doc button { flex: none; min-height: 44px; white-space: nowrap; }
+#onglets-tp button { background: #ffffff14; color: #fff; border: 0; border-radius: 8px 8px 0 0; padding: 8px 18px; }
+#onglets-tp button:hover { background: #ffffff33; }
 #onglets-tp button[aria-current=true] { background: var(--fond); color: var(--marine); font-weight: 700; }
+#onglets-tp [aria-current=true]:focus-visible { outline-color: var(--ardoise); }
 
-main { max-width: 1500px; margin: 0 auto; padding: 24px 28px 60px; }
-.intro { max-width: 900px; margin-bottom: 20px; }
-.intro h1 { font-size: 32px; margin: 0 0 6px; }
-.duree { color: var(--gris); font-size: 15px; white-space: nowrap; }
-.avant { border-left: 4px solid var(--ardoise); background: var(--panneau); padding: 10px 16px; }
-.avant ul { margin: 0; padding-left: 18px; }
+main { max-width: 1500px; margin: 0 auto; padding: var(--marge) var(--marge) 56px; }
+#alerte { background: var(--creme); border: 1px solid var(--rouille); border-radius: var(--rayon); padding: 12px 16px; margin-bottom: 20px; }
+#accueil { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; background: #fff; border: 1px solid var(--orange); border-radius: var(--rayon); box-shadow: var(--ombre); padding: var(--bloc); margin-bottom: 28px; }
+#accueil > :first-child { flex: 1 1 min(100%, 480px); }
+#accueil h2 { margin: 0 0 6px; font-size: 21px; }
+#accueil p { margin: 0; max-width: 85ch; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.principal, .discret { border-radius: 6px; font-weight: 600; max-width: 100%; }
+.principal { background: var(--marine); color: #fff; border: 1px solid var(--marine); padding: 10px 20px; min-height: 44px; }
+.principal:hover { background: var(--ardoise); border-color: var(--ardoise); }
+.principal:disabled { background: var(--gris); border-color: var(--gris); cursor: default; }
+.discret { background: none; border: 1px solid var(--ardoise); color: var(--ardoise); padding: 6px 14px; min-height: 38px; }
+.discret:hover { background: var(--ardoise); color: #fff; }
 
-#accueil { background: #fff; border: 2px solid var(--orange); border-radius: 10px; padding: 18px 24px; margin-bottom: 24px; max-width: 900px; }
-#accueil h2 { margin: 0 0 8px; font-size: 22px; }
-.principal { background: var(--marine); color: #fff; border: 0; border-radius: 6px; padding: 10px 20px; font-weight: 600; }
-.principal:hover { background: var(--ardoise); }
-.principal:disabled { background: var(--gris); cursor: default; }
-#alerte { background: #FBEDE3; border-left: 4px solid var(--rouille); padding: 10px 16px; margin-bottom: 18px; }
+.intro { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: flex-start; margin-bottom: 28px; }
+.intro > div { flex: 1 1 min(100%, 400px); }
+.intro h1 { font-size: clamp(25px, 3.4vw, 34px); margin: 0 0 8px; }
+.intro p { max-width: 75ch; }
+.intro p:last-child { margin-bottom: 0; }
+.duree { color: var(--gris); font-size: 15px; }
+.avant { background: var(--panneau); border-radius: var(--rayon); padding: 14px 18px; }
+.avant + .avant { margin-top: 12px; }
+.avant b { display: block; margin-bottom: 4px; color: var(--marine); }
+.avant ul { margin: 0; padding-left: 20px; }
+.avant li + li { margin-top: 4px; }
 
 .atelier { display: grid; grid-template-columns: minmax(320px, 420px) minmax(0, 1fr); gap: 28px; align-items: start; }
 @media (max-width: 1000px) { .atelier { grid-template-columns: minmax(0, 1fr); } }
 /* les consignes restent à l'écran pendant que l'élève descend dans ses réponses */
-@media (min-width: 1001px) { .colonne { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; padding: 8px 6px 8px 0; } }
-.barre { height: 8px; border-radius: 4px; background: var(--trait); overflow: hidden; margin: 6px 0 14px; }
-.barre div { height: 100%; width: 0; background: var(--orange); transition: width .3s; }
-.etape { background: #fff; border: 1px solid var(--trait); border-radius: 8px; margin-bottom: 10px; }
-.etape.courante { border-color: var(--orange); box-shadow: 0 2px 10px #1e2a441a; }
-.etape > button { display: flex; gap: 12px; align-items: baseline; width: 100%; text-align: left; background: none; border: 0; padding: 12px 16px; }
-.etape > button b { flex: 1; font: 700 17px/1.25 var(--titre); color: var(--marine); }
-.puce { color: var(--rouille); font-weight: 700; }
-.faite .puce { color: var(--ardoise); }
-.corps { padding: 0 16px 14px; }
-.corps ol { margin: 0 0 12px; padding-left: 22px; }
-.corps li { margin-bottom: 6px; }
-.corps details { background: var(--panneau); border-radius: 6px; padding: 8px 12px; margin-bottom: 10px; }
-summary { cursor: pointer; font-weight: 600; }
-.voir { border-left: 4px solid var(--orange); padding: 2px 12px; margin-bottom: 12px; }
+@media (min-width: 1001px) { .colonne { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; scrollbar-width: thin; padding: 8px 6px 8px 0; } }
+#avancement { font-weight: 600; color: var(--marine); }
+.barre { height: 8px; border-radius: 4px; background: var(--trait); overflow: hidden; margin: 6px 0 16px; }
+.barre div { height: 100%; width: 0; border-radius: 4px; background: var(--orange); transition: width .3s; }
+#etapes h3 { margin: 24px 0 10px; font-size: 18px; }
+.etape { background: #fff; border: 1px solid var(--trait); border-radius: var(--rayon); margin-bottom: 10px; }
+.etape.courante { border-color: var(--orange); box-shadow: var(--ombre); }
+.etape > button { display: flex; gap: 12px; align-items: center; width: 100%; min-height: 52px; text-align: left; background: none; border: 0; border-radius: var(--rayon); padding: 10px 16px; }
+.etape > button:hover { background: var(--fond); }
+.etape > button b { flex: 1; min-width: 0; font: 700 17px/1.25 var(--titre); color: var(--marine); }
+.etape > button::after { content: ""; flex: none; width: 8px; height: 8px; margin: -4px 3px 0; border: solid var(--gris); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.etape > button[aria-expanded=true]::after { margin-top: 4px; transform: rotate(-135deg); }
+.puce { flex: none; min-width: 52px; text-align: center; background: var(--creme); color: var(--rouille); border-radius: 6px; padding: 2px 7px; font-size: 14.5px; font-weight: 700; }
+.faite .puce { background: var(--ardoise); color: #fff; }
+.corps { padding: 4px 16px 16px; }
+.corps ol { margin: 0 0 14px; padding-left: 22px; }
+.corps li { margin-bottom: 8px; padding-left: 2px; }
+.corps li::marker { color: var(--rouille); font-weight: 700; }
+.corps details, .voir { border-radius: 8px; padding: 10px 14px; margin-bottom: 12px; }
+.corps details { background: var(--panneau); }
+.voir { background: var(--creme); }
 .voir b { color: var(--rouille); display: block; }
-.fait { display: flex; gap: 8px; align-items: center; font-weight: 600; }
-.fait input { width: 20px; height: 20px; accent-color: var(--marine); }
+summary { cursor: pointer; font-weight: 600; }
+details[open] summary { margin-bottom: 6px; }
+.fait { display: flex; gap: 10px; align-items: center; min-height: 44px; font-weight: 600; border-top: 1px solid var(--trait); padding-top: 10px; cursor: pointer; }
+.fait input { width: 22px; height: 22px; margin: 0; accent-color: var(--marine); cursor: pointer; }
 
-.papier { background: #fff; border: 1px solid var(--trait); border-radius: 8px; overflow: hidden; }
-#onglets-doc { display: flex; flex-wrap: wrap; background: var(--panneau); border-bottom: 1px solid var(--trait); }
-#onglets-doc button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 10px 16px; }
+.papier, .bloc { background: #fff; border: 1px solid var(--trait); border-radius: var(--rayon); box-shadow: var(--ombre); }
+.papier { overflow: hidden; }
+#onglets-doc { background: var(--panneau); border-bottom: 1px solid var(--trait); }
+#onglets-doc button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 8px 16px; line-height: 1.25; text-align: left; }
+#onglets-doc button:hover { background: #ffffff99; }
 #onglets-doc button[aria-current=true] { background: #fff; border-color: var(--orange); font-weight: 700; }
-#onglets-doc small { color: var(--gris); font-weight: 400; }
-.doc { padding: 18px 24px 24px; overflow-x: auto; }
+#onglets-doc :focus-visible { outline-offset: -3px; }
+#onglets-doc small { display: block; color: var(--gris); font-size: 13px; font-weight: 400; }
+.doc { padding: var(--bloc); container-type: inline-size; }
+.doc > :first-child { margin-top: 0; }
 .doc h1 { font-size: 25px; margin: 0 0 12px; }
-.doc h2 { font-size: 19px; border-bottom: 1px solid var(--trait); padding-bottom: 4px; margin: 24px 0 10px; }
-.doc table { border-collapse: collapse; width: 100%; margin-bottom: 12px; }
-.doc th { background: var(--marine); color: #fff; text-align: left; padding: 7px 10px; font-size: 14.5px; }
+.doc h2 { font-size: 20px; border-bottom: 1px solid var(--trait); padding-bottom: 6px; margin: 28px 0 12px; }
+.doc p, .doc li { max-width: 85ch; }
+.defile { overflow-x: auto; scrollbar-width: thin; margin-bottom: 16px; }
+.doc table { border-collapse: collapse; width: 100%; }
+.doc th { background: var(--marine); color: #fff; text-align: left; vertical-align: bottom; padding: 9px 10px; font-size: 14.5px; line-height: 1.3; }
 .doc th code { color: var(--encre); }
-.doc td { border-bottom: 1px solid var(--trait); padding: 6px 8px; vertical-align: top; min-width: 90px; }
-.doc pre { background: var(--panneau); padding: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
-.champ { width: 100%; border: 1px solid #A9A595; border-radius: 5px; background: #fff; padding: 6px 8px; resize: none; field-sizing: content; min-height: 36px; display: block; }
+.doc td { border-bottom: 1px solid var(--trait); padding: 8px 10px; vertical-align: top; min-width: 90px; overflow-wrap: normal; }
+.doc pre { background: var(--panneau); border-radius: 8px; padding: 14px; white-space: pre-wrap; overflow-wrap: anywhere; font: 14.5px/1.55 Consolas, "Cascadia Mono", monospace; }
+.champ { width: 100%; border: 1px solid var(--bord-champ); border-radius: 6px; background: #fff; padding: 7px 10px; resize: none; field-sizing: content; min-height: 40px; display: block; }
+.champ:hover:enabled { border-color: var(--ardoise); }
+.champ:focus-visible { outline-offset: 0; }
 td .champ { min-width: 80px; }
-.phrase { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; margin: 0 0 10px; }
+.phrase { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; margin: 0 0 12px; }
 .phrase .champ { flex: 1 1 220px; }
 .champ.active { border-color: var(--orange); background: #FFF9F3; }
 .champ:disabled { background: var(--panneau); border-style: dashed; cursor: not-allowed; }
-.pied-doc { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; border-top: 1px solid var(--trait); padding: 10px 24px; background: var(--fond); color: var(--gris); }
-.pied-doc .etat { flex: 1; }
-.discret { background: none; border: 1px solid var(--ardoise); color: var(--ardoise); border-radius: 6px; padding: 5px 12px; }
+/* document étroit : chaque ligne du tableau devient une fiche, le nom de la colonne au-dessus de la valeur */
+@container (max-width: 560px) {
+  .doc thead { display: none; }
+  .doc table, .doc tbody, .doc tr, .doc td { display: block; }
+  .doc tr { border: 1px solid var(--trait); border-radius: 8px; padding: 6px 12px; margin-bottom: 10px; }
+  .doc td { border: 0; padding: 5px 0; overflow-wrap: anywhere; }
+  .doc td:not([data-titre=""])::before { content: attr(data-titre); display: block; color: var(--gris); font-size: 14px; font-weight: 600; }
+}
+.pied-doc { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; border-top: 1px solid var(--trait); padding: 12px var(--bloc); background: var(--fond); color: var(--gris); }
+.pied-doc .etat { flex: 1 1 220px; }
 
-.bloc { background: #fff; border: 1px solid var(--trait); border-radius: 8px; padding: 16px 24px; margin-top: 20px; }
-.bloc h2 { margin: 0 0 6px; font-size: 21px; }
-.bloc pre { background: var(--marine); color: #fff; border-radius: 6px; padding: 12px 16px; white-space: pre-wrap; overflow-wrap: anywhere; font: 14.5px/1.6 Consolas, monospace; }
+.bloc { padding: var(--bloc); margin-top: 20px; }
+.bloc h2 { margin: 0 0 8px; font-size: 21px; }
+.bloc > :last-child { margin-bottom: 0; }
+.bloc p, .bloc li { max-width: 85ch; }
+.bloc ol { padding-left: 22px; }
+.bloc li { margin-bottom: 6px; }
+.bloc ul:not(.points) { padding-left: 20px; margin-top: 6px; }
+.bloc pre { background: var(--marine); color: #fff; border-radius: 8px; padding: 14px 16px; margin: 0 0 12px; white-space: pre-wrap; overflow-wrap: anywhere; font: 14.5px/1.6 Consolas, "Cascadia Mono", monospace; }
+.bloc .principal { margin-bottom: 14px; }
 .points { list-style: none; margin: 10px 0; padding: 0; }
-.points li { border-left: 4px solid var(--ardoise); padding: 3px 10px; margin-bottom: 4px; }
-.points .revoir { border-color: var(--rouille); background: #FBEDE3; }
+.points li { background: var(--panneau); border-radius: 6px; padding: 6px 12px; margin-bottom: 6px; }
+.points .revoir { background: var(--creme); }
 .revoir b, .drapeau { color: var(--rouille); }
 .drapeau { font-weight: 700; font-size: 15px; white-space: nowrap; }
 .ok b { color: var(--ardoise); }
-footer { text-align: center; color: var(--gris); padding: 0 0 24px; font-size: 14px; }
+footer { text-align: center; color: var(--gris); padding: 0 var(--marge) 28px; font-size: 14px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
@@ -109,10 +163,10 @@ footer { text-align: center; color: var(--gris); padding: 0 0 24px; font-size: 1
 <main>
   <div id="alerte" role="alert" hidden></div>
   <section id="accueil">
-    <h2>Ouvrez d'abord le dossier de votre dépôt</h2>
-    <p id="accueil-texte">Choisissez le dossier que vous avez cloné sur votre PC. Le navigateur vous demande l'autorisation de le modifier : acceptez. Vos réponses s'enregistrent alors directement dans vos fichiers.</p>
-    <button class="principal" id="ouvrir">Choisir le dossier</button>
-    <button class="discret" id="autre" hidden>Choisir un autre dossier</button>
+    <div><h2>Ouvrez d'abord le dossier de votre dépôt</h2>
+    <p id="accueil-texte">Choisissez le dossier que vous avez cloné sur votre PC. Le navigateur vous demande l'autorisation de le modifier : acceptez. Vos réponses s'enregistrent alors directement dans vos fichiers.</p></div>
+    <div class="actions"><button class="principal" id="ouvrir">Choisir le dossier</button>
+    <button class="discret" id="autre" hidden>Choisir un autre dossier</button></div>
   </section>
   <div class="intro" id="intro"></div>
   <div class="atelier">
@@ -391,8 +445,8 @@ function avecChamps(texte, titre) {
 }
 function tableau(lignes) {
   const [tete, ...reste] = lignes;
-  return `<table><thead><tr>${tete.map(c => `<th scope="col">${enLigne(c.replaceAll("_", " "))}</th>`).join("")}</tr></thead><tbody>${
-    reste.map(l => `<tr>${l.map((c, i) => `<td>${avecChamps(c, tete[i])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+  return `<div class="defile"><table><thead><tr>${tete.map(c => `<th scope="col">${enLigne(c.replaceAll("_", " "))}</th>`).join("")}</tr></thead><tbody>${
+    reste.map(l => `<tr>${l.map((c, i) => `<td data-titre="${echapper((tete[i] || "").replaceAll("_", " ").replace(/[`*]/g, ""))}">${avecChamps(c, tete[i])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 function enHtml(chemin, texte) {
   if (type(chemin) === "csv") return tableau(lireCsv(texte));
@@ -500,7 +554,7 @@ function afficherEtapes() {
     return `<div class="etape ${ouverte ? "courante" : ""} ${faite ? "faite" : ""}">
       <button data-etape="${e.id}" aria-expanded="${ouverte}"><span class="puce">${faite ? "✓" : e.id}</span><b>${enLigne(e.titre)}</b>${vus.some(p => !p.ok) ? '<span class="drapeau">À revoir</span>' : ""}</button>
       <div class="corps" ${ouverte ? "" : "hidden"}><ol>${e.consigne.map(c => `<li>${enLigne(c)}</li>`).join("")}</ol>
-      ${e.indice ? `<details><summary>Je bloque : voir l'indice</summary>${enLigne(e.indice)}</details>` : ""}
+      ${(e.indice || "").split("\n").filter(Boolean).map((t, i, l) => `<details><summary>Je bloque : voir l'indice${l.length > 1 ? " " + (i + 1) : ""}</summary>${enLigne(t)}</details>`).join("")}
       ${e.voir ? `<div class="voir"><b>Vous devez voir</b>${enLigne(e.voir)}</div>` : ""}
       ${vus.length ? points(vus) : ""}
       <label class="fait"><input type="checkbox" data-faite="${e.id}" ${faite ? "checked" : ""}>J'ai terminé</label></div></div>`;
@@ -516,10 +570,12 @@ function afficherEtapes() {
 function afficherTp() {
   if (!tp.etapes.some(e => e.id === etape)) etape = (tp.etapes.find(e => !memoire.faites[e.id]) || tp.etapes[0]).id;
   if (![...tp.donnees, ...tp.rendus].includes(doc)) doc = documentDe(tp.etapes.find(e => e.id === etape), [...tp.donnees, ...tp.rendus]) || tp.donnees[0] || tp.rendus[0];
-  $("intro").innerHTML = `<h1>${tp.id} · ${enLigne(tp.titre)}</h1><p class="duree">${tp.duree} min${tp.debrief ? ", débrief compris" : ""}</p><p>${enLigne(tp.cas)}</p>`
+  const notes = (tp === D.tps[0] ? `<div class="avant"><b>À faire en premier</b><p>Donnez le lien de votre dépôt public au formateur avec <a href="https://docs.google.com/forms/d/e/1FAIpQLSfwUEf-WUC0jZeu_ZUeIJf6G3VKmNRUmF8S1NQZdPnoPDcTdA/viewform" target="_blank" rel="noopener">le formulaire de rendu</a>. Une seule fois pour tout le module.</p></div>` : "")
     + (tp.avant.length ? `<div class="avant"><b>Avant de commencer</b><ul>${tp.avant.map(a => `<li>${enLigne(a)}</li>`).join("")}</ul></div>` : "");
-  if (tp === D.tps[0]) $("intro").innerHTML += `<div class="avant"><b>À faire en premier</b><p>Donnez le lien de votre dépôt public au formateur avec <a href="https://docs.google.com/forms/d/e/1FAIpQLSfwUEf-WUC0jZeu_ZUeIJf6G3VKmNRUmF8S1NQZdPnoPDcTdA/viewform" target="_blank" rel="noopener">le formulaire de rendu</a>. Une seule fois pour tout le module.</p></div>`;
+  $("intro").innerHTML = `<div><h1>${tp.id} · ${enLigne(tp.titre)}</h1><p class="duree">${tp.duree} min${tp.debrief ? ", débrief compris" : ""}</p><p>${enLigne(tp.cas)}</p></div>` + (notes && `<div>${notes}</div>`);
   afficherEtapes(); afficherDoc();
+  const nav = $("onglets-tp"), b = nav.querySelector("[aria-current=true]");
+  nav.scrollLeft = b.offsetLeft - (nav.clientWidth - b.offsetWidth) / 2;   // l'onglet choisi reste visible sur un écran étroit
 }
 
 /* ---------- actions ---------- */
@@ -567,7 +623,7 @@ addEventListener("focus", async () => {
 addEventListener("beforeunload", e => { if (rendus.some(f => f.sales.size)) e.preventDefault(); });
 
 $("titre-module").textContent = document.title = "Guide des TP · " + D.titre;
-if (!git) $("accueil-texte").textContent = "Sur la page GitHub de votre dépôt, cliquez sur « Code », puis « Download ZIP », et extrayez le fichier. Choisissez ici le dossier extrait qui contient TP1. Le navigateur vous demande l'autorisation de le modifier : acceptez. Vos réponses s'enregistrent alors directement dans vos fichiers.";
+if (!git) $("accueil-texte").textContent = "Votre dépôt est celui que vous avez créé avec « Use this template », pas le dépôt modèle du formateur. Sur sa page GitHub, cliquez sur « Code », puis « Download ZIP », et extrayez le fichier. Choisissez ici le dossier extrait qui contient TP1. Le navigateur vous demande l'autorisation de le modifier : acceptez. Vos réponses s'enregistrent alors directement dans vos fichiers.";
 if (D.travail === "github") {
   $("par-github").hidden = false; $("par-git").hidden = $("commandes").hidden = document.querySelector('[data-copier="commandes"]').hidden = true;
 }
